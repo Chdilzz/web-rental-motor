@@ -1,0 +1,1506 @@
+:root {
+    --navy: #101d35;
+    --blue: #4268f5;
+    --blue-dark: #2e50d7;
+    --text: #17233b;
+    --muted: #788398;
+    --bg: #f7f9fc;
+    --line: #e9edf4;
+    --white: #fff;
+    --green: #31a875
+}
+
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:90px
+}
+
+body {
+    font-family:'DM Sans',sans-serif;
+    color:var(--text);
+    background:#fff;
+    line-height:1.6
+}
+
+h1,h2,h3,h4,.brand {
+    font-family:Manrope,sans-serif;
+    letter-spacing:-.04em
+}
+
+a {
+    color:inherit;
+    text-decoration:none
+}
+
+.container {
+    width:min(1160px,calc(100% - 48px));
+    margin:auto
+}
+
+.site-header {
+    height:84px;
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:20;
+    border-bottom:1px solid rgba(233,237,244,.7)
+}
+
+.navbar {
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between
+}
+
+.brand {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:25px;
+    font-weight:800;
+    color:var(--navy);
+    letter-spacing:-.07em
+}
+
+.brand>span:last-child {
+    color:var(--blue);
+    margin-left:-8px
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.brand-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:34px;
+    font-size:13px;
+    font-weight:600;
+    color:#667187
+}
+
+.nav-links a {
+    transition:.2s
+}
+
+.nav-links a:hover,.nav-links .active {
+    color:var(--blue)
+}
+
+.nav-links .nav-cta {
+    background:var(--navy);
+    color:#fff;
+    padding:13px 20px;
+    border-radius:10px
+}
+
+.nav-cta span {
+    margin-left:12px;
+    color:#a9bbff
+}
+
+.menu-toggle {
+    display:none;
+    border:0;
+    background:none;
+    cursor:pointer
+}
+
+.hero {
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(120deg,#f7f9ff 0%,#f5f8ff 55%,#eef2ff 100%);
+    padding:72px 0 105px
+}
+
+.hero-grid {
+    display:grid;
+    grid-template-columns:1fr 1.03fr;
+    align-items:center;
+    gap:40px
+}
+
+.eyebrow,.section-kicker {
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.16em;
+    color:var(--blue)
+}
+
+.eyebrow {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:22px
+}
+
+.eyebrow-dot {
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--blue);
+    box-shadow:0 0 0 5px #e5eaff
+}
+
+.hero h1 {
+    font-size:clamp(42px,5.1vw,68px);
+    line-height:1.12;
+    font-weight:800;
+    color:var(--navy);
+    margin-bottom:22px
+}
+
+.hero h1 span,.section-heading h2 span,.services-copy h2 span,.about-copy h2 span,.cta-content h2 span {
+    color:var(--blue)
+}
+
+.hero-copy>p {
+    max-width:480px;
+    color:#788398;
+    font-size:15px;
+    line-height:1.85
+}
+
+.hero-actions {
+    display:flex;
+    align-items:center;
+    gap:26px;
+    margin-top:30px
+}
+
+.button {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:24px;
+    padding:15px 22px;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:700;
+    transition:transform .2s,background .2s;
+    border:0;
+    cursor:pointer
+}
+
+.button:hover {
+    transform:translateY(-2px)
+}
+
+.button-primary {
+    background:var(--blue);
+    color:#fff;
+    box-shadow:0 12px 24px #4268f52a
+}
+
+.button-primary:hover {
+    background:var(--blue-dark)
+}
+
+.button span {
+    font-size:18px
+}
+
+.text-link {
+    font-size:13px;
+    font-weight:700;
+    color:var(--navy);
+    display:inline-flex;
+    align-items:center;
+    gap:10px
+}
+
+.text-link span {
+    color:var(--blue);
+    font-size:19px
+}
+
+.play-icon {
+    display:grid;
+    place-items:center;
+    width:34px;
+    height:34px;
+    border:1px solid #dfe5f3;
+    border-radius:50%;
+    font-size:10px!important;
+    color:var(--blue)!important
+}
+
+.hero-stats {
+    display:flex;
+    gap:34px;
+    margin-top:48px
+}
+
+.hero-stats>div {
+    display:flex;
+    flex-direction:column;
+    gap:3px
+}
+
+.hero-stats strong {
+    font:800 23px Manrope;
+    color:var(--navy);
+    letter-spacing:-.05em
+}
+
+.hero-stats strong span {
+    color:var(--blue);
+    font-size:18px
+}
+
+.hero-stats small {
+    font-size:11px;
+    color:#8b95a8
+}
+
+.hero-visual {
+    position:relative;
+    min-height:410px;
+    display:flex;
+    align-items:center;
+    justify-content:center
+}
+
+.hero-image-wrap {
+    position:relative;
+    z-index:2;
+    width:100%;
+    height:380px;
+    border-radius:26px;
+    overflow:hidden;
+    transform:rotate(1.5deg);
+    box-shadow:0 25px 60px #243b7220
+}
+
+.hero-image-wrap:after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,#0b173a20,transparent 60%)
+}
+
+.hero-image-wrap img {
+    width:100%;
+    height:100%;
+    object-fit:cover
+}
+
+.hero-shape {
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:#dfe6ff;
+    border-radius:50%;
+    right:-50px;
+    top:0
+}
+
+.floating-card {
+    position:absolute;
+    z-index:3;
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 15px 45px #182a501a;
+    padding:14px 18px;
+    display:flex;
+    align-items:center;
+    gap:12px
+}
+
+.floating-card strong {
+    display:block;
+    font-size:12px;
+    color:var(--navy)
+}
+
+.floating-card small {
+    display:block;
+    font-size:10px;
+    color:#8b95a8;
+    margin-top:2px
+}
+
+.float-rating {
+    top:36px;
+    left:-24px
+}
+
+.rating-star {
+    font-size:21px;
+    color:#ffb642
+}
+
+.float-availability {
+    bottom:28px;
+    right:-18px
+}
+
+.availability-icon {
+    display:grid;
+    place-items:center;
+    width:34px;
+    height:34px;
+    border-radius:10px;
+    background:#e7f8ef;
+    color:#2aab73;
+    font-weight:800
+}
+
+.hero-bottom-line {
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:16px;
+    background:#fff;
+    border-radius:50% 50% 0 0
+}
+
+.booking-section {
+    position:relative;
+    margin-top:-52px;
+    z-index:5
+}
+
+.booking-card {
+    background:#fff;
+    border-radius:18px;
+    padding:26px 30px 22px;
+    box-shadow:0 20px 60px #1d31500f;
+    border:1px solid #edf0f7
+}
+
+.booking-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:22px
+}
+
+.booking-heading h2 {
+    font-size:22px;
+    color:var(--navy);
+    margin-top:2px
+}
+
+.booking-step {
+    font:800 13px Manrope;
+    color:var(--blue)
+}
+
+.booking-step i {
+    font-style:normal;
+    color:#a6afbf
+}
+
+.booking-fields {
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr auto;
+    gap:16px;
+    align-items:end
+}
+
+.booking-fields label>span {
+    display:block;
+    font-size:11px;
+    font-weight:700;
+    color:#6e7a90;
+    margin-bottom:9px
+}
+
+.field-control {
+    height:48px;
+    border:1px solid #e8edf5;
+    border-radius:9px;
+    display:flex;
+    align-items:center;
+    padding:0 12px;
+    gap:9px
+}
+
+.field-icon {
+    color:var(--blue);
+    font-size:17px
+}
+
+.field-control input {
+    width:100%;
+    min-width:0;
+    border:0;
+    outline:0;
+    font:500 12px 'DM Sans';
+    color:var(--navy);
+    background:transparent
+}
+
+.field-control input::placeholder {
+    color:#a5afbf
+}
+
+.booking-submit {
+    height:48px;
+    white-space:nowrap;
+    padding:0 24px
+}
+
+.booking-message {
+    font-size:12px;
+    color:var(--blue);
+    margin-top:10px;
+    min-height:17px
+}
+
+.section-padding {
+    padding:100px 0
+}
+
+.cars-section {
+    background:#fff
+}
+
+.section-heading {
+    display:flex;
+    align-items:end;
+    justify-content:space-between;
+    margin-bottom:35px
+}
+
+.section-heading h2,.services-copy h2,.about-copy h2,.cta-content h2 {
+    font-size:clamp(31px,3.6vw,44px);
+    line-height:1.2;
+    color:var(--navy);
+    margin:10px 0 12px;
+    font-weight:800
+}
+
+.section-heading p,.services-copy>p,.about-copy>p {
+    font-size:14px;
+    color:#7b8699
+}
+
+.desktop-link {
+    margin-bottom:8px
+}
+
+.car-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px
+}
+
+.car-card {
+    border:1px solid #edf0f6;
+    border-radius:16px;
+    overflow:hidden;
+    background:#fff;
+    transition:.25s
+}
+
+.car-card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 20px 45px #182a5010
+}
+
+.car-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    position: relative;
+    background: #f2f5fa;
+    overflow: hidden;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.car-card:hover .car-image img {
+    transform:scale(1.04)
+}
+
+.car-tag {
+    position:absolute;
+    z-index:2;
+    top:15px;
+    left:15px;
+    background:#fff;
+    color:var(--blue);
+    font-size:10px;
+    font-weight:700;
+    padding:7px 11px;
+    border-radius:6px
+}
+
+.tag-blue {
+    color:#3b83ce
+}
+
+.tag-green {
+    color:#269b70
+}
+
+.car-info {
+    padding:20px
+}
+
+.car-title {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px
+}
+
+.car-title h3 {
+    font-size:18px;
+    color:var(--navy)
+}
+
+.car-rating {
+    font-size:11px;
+    color:#f3a62d;
+    font-weight:700
+}
+
+.car-type {
+    font-size:11px;
+    color:#8a95a8;
+    margin-top:4px
+}
+
+.car-specs {
+    display:flex;
+    gap:15px;
+    padding:17px 0;
+    margin:13px 0;
+    border-top:1px solid #edf0f6;
+    border-bottom:1px solid #edf0f6;
+    font-size:10px;
+    color:#788398
+}
+
+.car-price {
+    display:flex;
+    align-items:center;
+    justify-content:space-between
+}
+
+.car-price strong {
+    font:800 17px Manrope;
+    color:var(--navy)
+}
+
+.car-price small {
+    font-size:11px;
+    color:#8a95a8;
+    margin-left:4px
+}
+
+.book-car {
+    width:38px;
+    height:38px;
+    border:0;
+    border-radius:10px;
+    background:#edf1ff;
+    color:var(--blue);
+    font-size:21px;
+    cursor:pointer;
+    transition:.2s
+}
+
+.book-car:hover {
+    background:var(--blue);
+    color:#fff
+}
+
+.mobile-link {
+    display:none;
+    margin-top:25px
+}
+
+.services-section {
+    background:#f6f8fc
+}
+
+.services-grid {
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:100px;
+    align-items:center
+}
+
+.services-copy h2 {
+    margin-top:12px
+}
+
+.services-copy>p {
+    line-height:1.9;
+    max-width:390px;
+    margin-bottom:27px
+}
+
+.button-dark {
+    background:var(--navy);
+    color:#fff
+}
+
+.service-list {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:32px 26px
+}
+
+.service-item {
+    display:flex;
+    gap:15px
+}
+
+.service-icon {
+    flex:0 0 44px;
+    height:44px;
+    display:grid;
+    place-items:center;
+    background:#e8edff;
+    border-radius:12px;
+    color:var(--blue);
+    font-size:20px;
+    font-weight:700
+}
+
+.service-item h3 {
+    font-size:15px;
+    color:var(--navy);
+    margin:2px 0 7px
+}
+
+.service-item p {
+    font-size:12px;
+    line-height:1.75;
+    color:#7b8699
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:90px;
+    align-items:center
+}
+
+.about-image {
+    height:390px;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative
+}
+
+.about-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover
+}
+
+.about-caption {
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    background:#fff;
+    padding:13px 18px;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column
+}
+
+.about-caption strong {
+    font:800 14px Manrope;
+    color:var(--navy)
+}
+
+.about-caption span {
+    font-size:10px;
+    color:#8b95a8
+}
+
+.about-copy h2 {
+    margin:12px 0 17px
+}
+
+.about-copy>p {
+    line-height:1.9;
+    max-width:450px
+}
+
+.about-points {
+    display:grid;
+    gap:11px;
+    margin:23px 0 26px;
+    font-size:12px;
+    font-weight:600;
+    color:#56647b
+}
+
+.about-points span:first-letter {
+    color:var(--green)
+}
+
+.cta-section {
+    background:var(--blue);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+    padding:65px 0
+}
+
+.cta-content {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    z-index:2
+}
+
+.cta-content .section-kicker {
+    color:#cbd5ff
+}
+
+.cta-content h2 {
+    color:#fff;
+    margin-bottom:0
+}
+
+.cta-content h2 span {
+    color:#cbd5ff
+}
+
+.button-light {
+    background:#fff;
+    color:var(--navy)
+}
+
+.cta-circle {
+    position:absolute;
+    width:300px;
+    height:300px;
+    border:1px solid #ffffff20;
+    border-radius:50%;
+    right:20%;
+    top:-170px
+}
+
+.footer {
+    background:#101d35;
+    color:#fff;
+    padding:65px 0 0
+}
+
+.footer-main {
+    display:grid;
+    grid-template-columns:1.3fr .7fr 1fr 1.2fr;
+    gap:55px;
+    padding-bottom:50px
+}
+
+.brand-light {
+    color:#fff
+}
+
+.footer-brand p,.footer-newsletter p {
+    font-size:12px;
+    color:#a4aec2;
+    line-height:1.8;
+    margin-top:18px;
+    max-width:230px
+}
+
+.footer-column,.footer-newsletter {
+    display:flex;
+    flex-direction:column;
+    gap:12px
+}
+
+.footer-column h4,.footer-newsletter h4 {
+    font-size:13px;
+    color:#fff;
+    margin-bottom:5px
+}
+
+.footer-column a,.footer-column span {
+    font-size:12px;
+    color:#a4aec2
+}
+
+.footer-column a:hover {
+    color:#fff
+}
+
+.footer-newsletter p {
+    margin:0
+}
+
+.footer-newsletter form {
+    display:flex;
+    border:1px solid #34415a;
+    border-radius:9px;
+    overflow:hidden;
+    margin-top:5px
+}
+
+.footer-newsletter input {
+    min-width:0;
+    width:100%;
+    background:transparent;
+    border:0;
+    outline:0;
+    padding:13px;
+    color:#fff;
+    font:12px 'DM Sans'
+}
+
+.footer-newsletter button {
+    width:44px;
+    flex:0 0 44px;
+    border:0;
+    background:var(--blue);
+    color:#fff;
+    font-size:20px;
+    cursor:pointer
+}
+
+.footer-newsletter small {
+    font-size:10px;
+    color:#a4aec2;
+    min-height:14px
+}
+
+.footer-bottom {
+    border-top:1px solid #28364f;
+    padding:20px 0;
+    display:flex;
+    justify-content:space-between;
+    color:#8793a9;
+    font-size:10px
+}
+
+@media(max-width:950px) {
+    .nav-links {
+        gap:20px
+    }
+    .hero-grid {
+        gap:20px
+    }
+    .hero-visual {
+        min-height:340px
+    }
+    .hero-image-wrap {
+        height:320px
+    }
+    .hero-stats {
+        gap:22px
+    }
+    .booking-fields {
+        grid-template-columns:1fr 1fr
+    }
+    .booking-submit {
+        width:100%
+    }
+    .services-grid,.about-grid {
+        gap:45px
+    }
+    .footer-main {
+        gap:30px;
+        grid-template-columns:1fr 1fr
+    }
+    .car-image {
+        height:170px
+    }
+}
+
+@media(max-width:700px) {
+    .container {
+        width:min(100% - 32px,540px)
+    }
+    .site-header {
+        height:70px
+    }
+    .brand {
+        font-size:23px
+    }
+    .menu-toggle {
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+        padding:8px
+    }
+    .menu-toggle span {
+        width:22px;
+        height:2px;
+        background:var(--navy);
+        border-radius:2px
+    }
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        right:0;
+        background:#fff;
+        padding:20px 24px 25px;
+        box-shadow:0 15px 25px #182a5010;
+        flex-direction:column;
+        align-items:stretch;
+        gap:18px
+    }
+    .nav-links.open {
+        display:flex
+    }
+    .nav-links .nav-cta {
+        text-align:center
+    }
+    .hero {
+        padding:48px 0 82px
+    }
+    .hero-grid {
+        grid-template-columns:1fr;
+        gap:25px
+    }
+    .hero h1 {
+        font-size:45px
+    }
+    .hero-copy>p {
+        font-size:14px
+    }
+    .hero-actions {
+        gap:17px;
+        flex-wrap:wrap
+    }
+    .hero-stats {
+        margin-top:32px;
+        justify-content:space-between;
+        gap:10px
+    }
+    .hero-stats strong {
+        font-size:20px
+    }
+    .hero-stats small {
+        font-size:10px
+    }
+    .hero-visual {
+        min-height:280px;
+        margin:0 8px
+    }
+    .hero-image-wrap {
+        height:270px;
+        border-radius:20px
+    }
+    .hero-shape {
+        width:230px;
+        height:230px;
+        right:-25px
+    }
+    .float-rating {
+        top:20px;
+        left:-10px;
+        padding:11px 13px
+    }
+    .float-availability {
+        bottom:12px;
+        right:-8px;
+        padding:11px 13px
+    }
+    .booking-section {
+        margin-top:-42px
+    }
+    .booking-card {
+        padding:22px 18px 17px
+    }
+    .booking-heading {
+        margin-bottom:18px
+    }
+    .booking-heading h2 {
+        font-size:20px
+    }
+    .booking-fields {
+        grid-template-columns:1fr;
+        gap:14px
+    }
+    .booking-submit {
+        margin-top:3px
+    }
+    .section-padding {
+        padding:72px 0
+    }
+    .section-heading {
+        align-items:start;
+        gap:20px;
+        flex-direction:column
+    }
+    .section-heading h2,.services-copy h2,.about-copy h2,.cta-content h2 {
+        font-size:34px
+    }
+    .section-heading p {
+        font-size:13px
+    }
+    .desktop-link {
+        display:none
+    }
+    .car-grid {
+        grid-template-columns:1fr;
+        gap:18px
+    }
+    .car-image {
+        height:220px
+    }
+    .car-info {
+        padding:18px
+    }
+    .mobile-link {
+        display:inline-flex
+    }
+    .services-grid,.about-grid {
+        grid-template-columns:1fr;
+        gap:35px
+    }
+    .service-list {
+        gap:25px 18px
+    }
+    .services-copy>p {
+        font-size:13px
+    }
+    .about-image {
+        height:300px
+    }
+    .about-copy>p {
+        font-size:13px
+    }
+    .cta-section {
+        padding:50px 0
+    }
+    .cta-content {
+        align-items:flex-start;
+        flex-direction:column;
+        gap:25px
+    }
+    .footer {
+        padding-top:48px
+    }
+    .footer-main {
+        grid-template-columns:1fr 1fr;
+        gap:35px 25px
+    }
+    .footer-brand {
+        grid-column:1/-1
+    }
+    .footer-brand p {
+        margin-top:12px
+    }
+    .footer-bottom {
+        gap:12px;
+        flex-direction:column
+    }
+    .footer-bottom span:last-child {
+        display:none
+    }
+}
+
+@media(max-width:400px) {
+    .hero h1 {
+        font-size:39px
+    }
+    .hero-stats {
+        gap:8px
+    }
+    .hero-stats strong {
+        font-size:18px
+    }
+    .hero-stats small {
+        font-size:9px
+    }
+    .service-list {
+        grid-template-columns:1fr
+    }
+    .car-specs {
+        gap:11px
+    }
+    .footer-main {
+        grid-template-columns:1fr
+    }
+    .footer-brand {
+        grid-column:auto
+    }
+}
+/* TEMA GARASI KAMU */
+
+:root {
+    --navy: #29245E;
+    --blue: #35BFC8;
+    --blue-dark: #239DA7;
+
+    --text: #29245E;
+    --muted: #777B91;
+    --bg: #F2FBFB;
+    --line: #E0EEEE;
+    --white: #FFFFFF;
+    --green: #31A875;
+
+    --yellow: #FFD52A;
+    --red: #F52B35;
+}
+
+/* Background utama */
+body {
+    background: #F2FBFB;
+    color: #29245E;
+}
+
+/* Header */
+.site-header {
+    background: #FFFFFF;
+}
+
+/* Bagian hero */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #E9FAFA 0%,
+        #F5FCFC 55%,
+        #DDF7F7 100%
+    );
+}
+
+/* Bagian pilihan motor */
+.cars-section {
+    background: #F2FBFB;
+}
+
+/* Card motor */
+.car-card {
+    background: #FFFFFF;
+    border: 1px solid #DCEEEE;
+    border-radius: 16px;
+}
+
+/* Background cover motor */
+.car-image {
+    background: #E8F8F8;
+}
+
+/* Label produk */
+.car-tag {
+    background: #FFD52A;
+    color: #29245E;
+}
+
+/* Tombol utama */
+.button-primary {
+    background: #29245E;
+    color: #FFFFFF;
+}
+
+.button-primary:hover {
+    background: #35BFC8;
+    color: #29245E;
+}
+
+/* Bagian layanan */
+.services-section {
+    background: #E5F7F7;
+}
+
+/* Bagian tentang kami */
+.about-section {
+    background: #FFFFFF;
+}
+
+/* Bagian ajakan */
+.cta-section {
+    background: #29245E;
+    color: #FFFFFF;
+}
+
+/* Footer */
+.footer {
+    background: #211D4D;
+    color: #FFFFFF;
+}
+/* WARNA IDENTITAS GARASI KAMU */
+
+/* Warna aksen kuning */
+.eyebrow-dot {
+    background: #FFD52A;
+    box-shadow: 0 0 0 5px #FFF3B8;
+}
+
+.car-rating {
+    color: #F5A623;
+}
+
+.car-tag {
+    background: #FFD52A;
+    color: #29245E;
+}
+
+/* Tombol utama */
+.button-primary {
+    background: #29245E;
+    color: #FFFFFF;
+}
+
+/* Tombol hover */
+.button-primary:hover {
+    background: #FFD52A;
+    color: #29245E;
+}
+
+/* Aksen merah untuk promo */
+.car-tag.tag-red {
+    background: #F52B35;
+    color: #FFFFFF;
+}
+
+/* Warna background */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #E9FAFA,
+        #F2FBFB,
+        #DDF7F7
+    );
+}
+
+/* Bagian layanan */
+.services-section {
+    background: #E5F7F7;
+}
+
+/* Footer */
+.footer {
+    background: #29245E;
+}
+/* Paksa warna tema Garasi Kamu */
+
+body {
+    background-color: #F2FBFB !important;
+}
+
+.hero {
+    background: #E5F7F7 !important;
+}
+
+.cars-section {
+    background: #F2FBFB !important;
+}
+
+.services-section {
+    background: #E5F7F7 !important;
+}
+
+.button-primary {
+    background-color: #29245E !important;
+    color: #FFFFFF !important;
+}
+
+.car-tag {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+.footer {
+    background-color: #29245E !important;
+}
+
+/* ==========================================================
+   GARASI KAMU - PALET WARNA YANG LEBIH TERLIHAT
+   Override ini sengaja diletakkan paling bawah agar menang
+   dari aturan warna lama yang ada di atas.
+   ========================================================== */
+:root {
+    --navy: #29245E;
+    --blue: #20BFC8;
+    --blue-dark: #1597A2;
+    --text: #29245E;
+    --muted: #626B85;
+    --bg: #EAF9F9;
+    --line: #D3EEEE;
+    --white: #FFFFFF;
+    --green: #31A875;
+    --yellow: #FFD52A;
+    --red: #F52B35;
+}
+
+body {
+    background-color: #EAF9F9 !important;
+    color: #29245E !important;
+}
+
+.site-header {
+    background-color: #FFFFFF !important;
+    border-bottom: 2px solid #D3EEEE !important;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #1597A2 !important;
+}
+
+.nav-links .nav-cta {
+    background-color: #29245E !important;
+    color: #FFFFFF !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, #D8F5F4 0%, #EAF9F9 52%, #C8EEEE 100%) !important;
+}
+
+.hero h1,
+.section-heading h2,
+.services-copy h2,
+.about-copy h2,
+.booking-heading h2,
+.car-title h3,
+.car-price strong {
+    color: #29245E !important;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.services-copy h2 span,
+.about-copy h2 span,
+.cta-content h2 span {
+    color: #1597A2 !important;
+}
+
+.eyebrow,
+.section-kicker,
+.eyebrow-dot {
+    color: #1597A2 !important;
+}
+
+.eyebrow-dot {
+    background: #FFD52A !important;
+    box-shadow: 0 0 0 5px #FFF0A8 !important;
+}
+
+.booking-card {
+    background-color: #FFFFFF !important;
+    border-color: #CDE9E9 !important;
+}
+
+.cars-section {
+    background-color: #EAF9F9 !important;
+}
+
+.car-card {
+    background-color: #FFFFFF !important;
+    border: 1px solid #BFE5E5 !important;
+    box-shadow: 0 8px 24px rgba(41, 36, 94, 0.07) !important;
+}
+
+.car-image {
+    background-color: #CFF1F1 !important;
+}
+
+.car-tag {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+.car-rating,
+.rating-star {
+    color: #F0A000 !important;
+}
+
+.car-specs {
+    border-color: #D3EEEE !important;
+}
+
+.book-car {
+    background-color: #DDF7F7 !important;
+    color: #29245E !important;
+}
+
+.book-car:hover {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+.button-primary {
+    background-color: #29245E !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 12px 24px rgba(41, 36, 94, 0.22) !important;
+}
+
+.button-primary:hover {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+.button-dark {
+    background-color: #29245E !important;
+    color: #FFFFFF !important;
+}
+
+.services-section {
+    background-color: #DDF5F4 !important;
+}
+
+.service-icon {
+    background-color: #BDEDED !important;
+    color: #29245E !important;
+}
+
+.about-section {
+    background-color: #F5FCFC !important;
+}
+
+.cta-section {
+    background-color: #29245E !important;
+    color: #FFFFFF !important;
+}
+
+.cta-content .section-kicker {
+    color: #FFD52A !important;
+}
+
+.button-light {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+.footer {
+    background-color: #211D4D !important;
+    color: #FFFFFF !important;
+}
+
+.footer-newsletter button {
+    background-color: #FFD52A !important;
+    color: #29245E !important;
+}
+
+@media (max-width: 700px) {
+    .nav-links {
+        background-color: #FFFFFF !important;
+    }
+}

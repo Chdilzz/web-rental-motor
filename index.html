@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rental motor nyaman, aman, dan terpercaya. Pilih motor favorit dan pesan dengan mudah." />
+  <title>DriveGo — Rental Motor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#home"><span class="brand-mark">
+      <img src="FOTO/logo.jpg" alt="Logo DriveGo">
+      </span> drive<span>go</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">Beranda</a><a href="#cars">Pilihan Motor</a><a href="#services">Layanan</a><a href="#about">Tentang Kami</a>
+        <a class="nav-cta" href="#booking">Pesan Sekarang <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> PERJALANAN LEBIH MUDAH</div>
+          <h1>Temukan motor<br>yang tepat untuk<br><span>perjalananmu.</span></h1>
+          <p>Jelajahi perjalanan dengan nyaman. Pilih motor favoritmu dan nikmati layanan rental yang praktis, aman, dan terpercaya.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#cars">Jelajahi Motor <span>→</span></a><a class="text-link" href="#about"><span class="play-icon">▶</span> Kenali DriveGo</a></div>
+          <div class="hero-stats"><div><strong>1.200<span>+</span></strong><small>Pelanggan puas</small></div><div><strong>50<span>+</span></strong><small>Motor tersedia</small></div><div><strong>4.9<span>/5</span></strong><small>Rating layanan</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap"><img src="FOTO/genio.jpeg" alt="Motor modern yang nyaman untuk perjalanan" /></div>
+          <div class="floating-card float-rating"><span class="rating-star">★</span><div><strong>4.9/5.0</strong><small>Rating pelanggan</small></div></div>
+          <div class="floating-card float-availability"><span class="availability-icon">✓</span><div><strong>Motor siap jalan</strong><small>Booking mudah & cepat</small></div></div>
+          <div class="hero-shape"></div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="booking-section container" id="booking">
+      <form class="booking-card" id="bookingForm">
+        <div class="booking-heading"><div><span class="section-kicker">MULAI PERJALANAN</span><h2>Pesan motormu</h2></div><span class="booking-step">01 <i>/ 03</i></span></div>
+        <div class="booking-fields">
+          <label><span>Lokasi penjemputan</span><div class="field-control"><span class="field-icon">⌖</span><input id="pickup" type="text" placeholder="Kota atau lokasi" required /></div></label>
+          <label><span>Tanggal mulai</span><div class="field-control"><span class="field-icon">▦</span><input id="startDate" type="date" required /></div></label>
+          <label><span>Tanggal selesai</span><div class="field-control"><span class="field-icon">▦</span><input id="endDate" type="date" required /></div></label>
+          <button class="button button-primary booking-submit" type="submit">Cari Motor <span>→</span></button>
+        </div>
+        <p class="booking-message" id="bookingMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="cars-section section-padding" id="cars">
+      <div class="container">
+        <div class="section-heading"><div><span class="section-kicker">PILIHAN TERBAIK</span><h2>Motor populer <span>untukmu.</span></h2><p>Temukan kendaraan yang sesuai dengan kebutuhan perjalananmu.</p></div><a class="text-link desktop-link" href="#booking">Lihat semua motor <span>→</span></a></div>
+        <div class="car-grid">
+          <article class="car-card"><div class="car-image"><span class="car-tag">Terpopuler</span><img src="FOTO/vario125.jpeg"Toyota sedan" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>VARIO 125 CC</h3><span class="car-rating">★ 4.9</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp450.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="VARIO 125 CC" aria-label="Pesan Honda Vario 125 CC">→</button></div></div></article>
+          <article class="car-card"><div class="car-image"><span class="car-tag tag-blue">Nyaman</span><img src="FOTO/pcx160.jpeg" alt="Mobil sport coupe" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>PCX 160 CC</h3><span class="car-rating">★ 4.8</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp650.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="PCX 160 CC" aria-label="Pesan Honda PCX 160 CC">→</button></div></div></article>
+          <article class="car-card"><div class="car-image"><span class="car-tag tag-green">Terlaris</span><img src="FOTO/beatdeluxe.jpeg" alt="SUV untuk perjalanan keluarga" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>BEAT DELUXE</h3><span class="car-rating">★ 4.9</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp500.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="BEAT DELUXE" aria-label="Pesan Honda Beat Deluxe">→</button></div></div></article>
+          <article class="car-card"><div class="car-image"><span class="car-tag">Terpopuler</span><img src="FOTO/scoopy.jpeg" alt="Toyota sedan" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>SCOOPY</h3><span class="car-rating">★ 4.9</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp450.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="SCOOPY" aria-label="Pesan Honda Scoopy">→</button></div></div></article>
+          <article class="car-card"><div class="car-image"><span class="car-tag tag-blue">Nyaman</span><img src="FOTO/genio.jpeg" alt="Mobil sport coupe" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>GENIO</h3><span class="car-rating">★ 4.8</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp650.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="GENIO" aria-label="Pesan Honda Genio">→</button></div></div></article>
+          <article class="car-card"><div class="car-image"><span class="car-tag tag-green">Terlaris</span><img src="FOTO/beatstreet.jpeg" alt="SUV untuk perjalanan keluarga" loading="lazy"></div><div class="car-info"><div class="car-title"><h3>BEAT STREET</h3><span class="car-rating">★ 4.9</span></div><p class="car-type">PRODUK TERBAIK HONDA NO 1.</p><div class="car-specs"><span>◉ MATIC / OTOMATIS</span><span>♙ KAPASITAS 2 ORANG</span></div><div class="car-price"><div><strong>Rp500.000.000</strong><small>/ hari</small></div><button class="book-car" data-car="BEAT STREET" aria-label="Pesan Honda Beat Street">→</button></div></div></article>
+        </div>
+        <a class="text-link mobile-link" href="#booking">Lihat semua motor <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="services-section section-padding" id="services"><div class="container services-grid"><div class="services-copy"><span class="section-kicker">KENAPA DRIVEGO?</span><h2>Perjalanan nyaman,<br><span>tanpa khawatir.</span></h2><p>Kami menghadirkan pengalaman rental motor yang mudah dari awal pemesanan hingga kamu tiba di tujuan.</p><a class="button button-dark" href="#booking">Pesan Perjalanan <span>→</span></a></div><div class="service-list"><article class="service-item"><span class="service-icon">✓</span><div><h3>Motor terawat</h3><p>Setiap kendaraan diperiksa dan dibersihkan sebelum digunakan.</p></div></article><article class="service-item"><span class="service-icon">⌁</span><div><h3>Harga transparan</h3><p>Informasi harga jelas tanpa biaya tersembunyi.</p></div></article><article class="service-item"><span class="service-icon">◷</span><div><h3>Proses cepat</h3><p>Pemesanan praktis dan tim kami siap membantu.</p></div></article><article class="service-item"><span class="service-icon">♧</span><div><h3>Perjalanan aman</h3><p>Pilihan kendaraan nyaman untuk berbagai kebutuhan.</p></div></article></div></div></section>
+
+    <section class="about-section section-padding" id="about"><div class="container about-grid"><div class="about-image"><img src="FOTO/pcx160.jpeg" alt="Perjalanan menggunakan motor di jalan" loading="lazy"><div class="about-caption"><strong>DriveGo</strong><span>Teman perjalananmu</span></div></div><div class="about-copy"><span class="section-kicker">TENTANG KAMI</span><h2>Lebih dari sekadar<br>rental <span>motor.</span></h2><p>DriveGo hadir untuk membantu setiap perjalanan menjadi lebih menyenangkan. Mulai dari perjalanan keluarga, kebutuhan bisnis, hingga liburan akhir pekan.</p><div class="about-points"><span>✓ Pilihan motor beragam</span><span>✓ Layanan ramah dan profesional</span><span>✓ Pemesanan praktis</span></div><a class="text-link" href="#booking">Mulai perjalananmu <span>→</span></a></div></div></section>
+
+    <section class="cta-section"><div class="container cta-content"><div><span class="section-kicker">SIAP BERANGKAT?</span><h2>Perjalanan berikutnya<br>dimulai <span>di sini.</span></h2></div><a class="button button-light" href="#booking">Pesan Motor Sekarang <span>→</span></a><div class="cta-circle"></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">D</span> drive<span>go</span></a><p>Teman perjalananmu untuk setiap tujuan. Nyaman, aman, dan mudah.</p></div><div class="footer-column"><h4>Menu</h4><a href="#home">Beranda</a><a href="#cars">Pilihan Motor</a><a href="#services">Layanan</a><a href="https://maps.app.goo.gl/Jmf2guQgi4dTtMA96?g_st=ac">Lokasi</a></div><div class="footer-column"><h4>Hubungi Kami</h4><a href="mailto:hello@drivego.id">hello@drivego.id</a><a href="https://wa.me/6289674203714" target="_blank" rel="noopener">WhatsApp</a><span>Jl. Bibis Kulon, RT.02/RW.17, Gilingan, Kec. Banjarsari, Kota Surakarta, Jawa Tengah 57134</span></div><div class="footer-newsletter"><h4>Dapatkan info terbaru</h4><p>Ikuti informasi dan penawaran menarik dari kami.</p><form id="newsletterForm"><input type="email" placeholder="Alamat email kamu" aria-label="Alamat email" required><button type="submit" aria-label="Daftar newsletter">→</button></form><small id="newsletterMessage" aria-live="polite"></small></div></div><div class="container footer-bottom"><span>© <span id="year"></span> DriveGo Rental. All rights reserved.</span><span>Dibuat untuk perjalanan yang lebih baik.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
